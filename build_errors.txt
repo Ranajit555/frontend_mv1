@@ -1,0 +1,132 @@
+Application bundle generation failed. [12.134 seconds] - 2026-02-22T09:06:35.159Z
+
+X [ERROR] TS2339: Property 'toggleDropdown' does not exist on type 'NotificationCenter'. [plugin angular-compiler]
+
+    src/app/features/notifications/components/notification-center.html:59:25:
+      59 │         <button (click)="toggleDropdown()"
+         ╵                          ~~~~~~~~~~~~~~
+
+  Error occurs in the template of component NotificationCenter.
+
+    src/app/features/notifications/components/notification-center.ts:9:15:
+      9 │   templateUrl: './notification-center.html',
+        ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'unreadCount' does not exist on type 'NotificationCenter'. [plugin angular-compiler]
+
+    src/app/features/notifications/components/notification-center.html:67:17:
+      67 │             @if (unreadCount() > 0) {
+         ╵                  ~~~~~~~~~~~
+
+  Error occurs in the template of component NotificationCenter.
+
+    src/app/features/notifications/components/notification-center.ts:9:15:
+      9 │   templateUrl: './notification-center.html',
+        ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'unreadCount' does not exist on type 'NotificationCenter'. [plugin angular-compiler]
+
+    src/app/features/notifications/components/notification-center.html:70:19:
+      70 │                 {{ unreadCount() > 9 ? '9+' : unreadCount() }}
+         ╵                    ~~~~~~~~~~~
+
+  Error occurs in the template of component NotificationCenter.
+
+    src/app/features/notifications/components/notification-center.ts:9:15:
+      9 │   templateUrl: './notification-center.html',
+        ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'unreadCount' does not exist on type 'NotificationCenter'. [plugin angular-compiler]
+
+    src/app/features/notifications/components/notification-center.html:70:46:
+      70 │                 {{ unreadCount() > 9 ? '9+' : unreadCount() }}
+         ╵                                               ~~~~~~~~~~~
+
+  Error occurs in the template of component NotificationCenter.
+
+    src/app/features/notifications/components/notification-center.ts:9:15:
+      9 │   templateUrl: './notification-center.html',
+        ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'showDropdown' does not exist on type 'NotificationCenter'. [plugin angular-compiler]
+
+    src/app/features/notifications/components/notification-center.html:75:13:
+      75 │         @if (showDropdown()) {
+         ╵              ~~~~~~~~~~~~
+
+  Error occurs in the template of component NotificationCenter.
+
+    src/app/features/notifications/components/notification-center.ts:9:15:
+      9 │   templateUrl: './notification-center.html',
+        ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'unreadCount' does not exist on type 'NotificationCenter'. [plugin angular-compiler]
+
+    src/app/features/notifications/components/notification-center.html:81:21:
+      81 │                 @if (unreadCount() > 0) {
+         ╵                      ~~~~~~~~~~~
+
+  Error occurs in the template of component NotificationCenter.
+
+    src/app/features/notifications/components/notification-center.ts:9:15:
+      9 │   templateUrl: './notification-center.html',
+        ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'markAllAsRead' does not exist on type 'NotificationCenter'. [plugin angular-compiler]
+
+    src/app/features/notifications/components/notification-center.html:82:33:
+      82 │                 <button (click)="markAllAsRead()"
+         ╵                                  ~~~~~~~~~~~~~
+
+  Error occurs in the template of component NotificationCenter.
+
+    src/app/features/notifications/components/notification-center.ts:9:15:
+      9 │   templateUrl: './notification-center.html',
+        ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] NG8002: Can't bind to 'ngClass' since it isn't a known property of 'div'. [plugin angular-compiler]
+
+    src/app/features/notifications/components/notification-center.html:95:20:
+      95 │ ...          [ngClass]="{'bg-teal-50 dark:bg-teal-900/20': notific...
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Error occurs in the template of component NotificationCenter.
+
+    src/app/features/notifications/components/notification-center.ts:9:15:
+      9 │   templateUrl: './notification-center.html',
+        ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'markAsRead' does not exist on type 'NotificationCenter'. [plugin angular-compiler]
+
+    src/app/features/notifications/components/notification-center.html:96:29:
+      96 │                     (click)="markAsRead(notification)">
+         ╵                              ~~~~~~~~~~
+
+  Error occurs in the template of component NotificationCenter.
+
+    src/app/features/notifications/components/notification-center.ts:9:15:
+      9 │   templateUrl: './notification-center.html',
+        ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+X [ERROR] TS2339: Property 'formatDate' does not exist on type 'NotificationCenter'. [plugin angular-compiler]
+
+    src/app/features/notifications/components/notification-center.html:98:62:
+      98 │ ...xs text-slate-500 mt-1">{{ formatDate(notification.createdDate)...
+         ╵                               ~~~~~~~~~~
+
+  Error occurs in the template of component NotificationCenter.
+
+    src/app/features/notifications/components/notification-center.ts:9:15:
+      9 │   templateUrl: './notification-center.html',
+        ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
